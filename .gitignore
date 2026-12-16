@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Triton compile cache
+.triton-cache/
+
+# Nsight Systems profile outputs (large binary traces)
+benchmarks/profiles/*.nsys-rep
+benchmarks/profiles/*.sqlite
+benchmarks/profiles/*.qdstrm
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
